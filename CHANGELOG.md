@@ -1,13 +1,23 @@
 Changelog
 =========
 
+## v12.1.0
+
+### Changes
+
+* Added `CrispClient.website.getLockStatusForConversation` and `CrispClient.website.lockOrUnlockConversation` methods, and `is_locked` and `resolved_at` to conversation types.
+* Added `conversations_nudge` and `conversations_lock` chatbox settings to website settings types.
+* Added `session:set_lock` event.
+
 ## v12.0.3
 
 ### Changes
 
-* Added `getLockStatusForConversation` and `lockOrUnlockConversation` methods, and `is_locked` and `resolved_at` to conversation types.
-* Added `conversations_nudge` and `conversations_lock` chatbox settings to website settings types.
-* Added `session:set_lock` event.
+* Added `email_channel` to the chatbox website settings (`WebsiteSettingsChatbox` and `WebsiteSettingsUpdateChatbox`).
+
+### Fixes
+
+* Fixed operator types to use the `snake_case` field names returned and expected by the REST API (`user_id`, `first_name`, `last_name`, `has_token`), instead of `camelCase` ones that were never populated or sent. Affects `WebsiteOperator`, `WebsiteOperatorsLastActiveListOne` and `WebsiteOperatorEmail` (used by `sendEmailToWebsiteOperators()`).
 
 ## v12.0.2
 
