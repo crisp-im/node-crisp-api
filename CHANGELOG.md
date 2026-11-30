@@ -1,6 +1,14 @@
 Changelog
 =========
 
+## v12.1.0
+
+### Changes
+
+* Added `CrispClient.website.getLockStatusForConversation` and `CrispClient.website.lockOrUnlockConversation` methods, and `is_locked` and `resolved_at` to conversation types.
+* Added `conversations_nudge` and `conversations_lock` chatbox settings to website settings types.
+* Added `session:set_lock` event.
+
 ## v12.0.3
 
 ### Changes
