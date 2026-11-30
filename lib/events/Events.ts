@@ -557,6 +557,7 @@ export interface EventsPlanSubscriptionUpdated extends EventsWebsiteGeneric {
     name: string;
     price?: number;
     trialing: boolean;
+    sandbox: boolean;
   };
 }
 

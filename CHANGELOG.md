@@ -1,6 +1,12 @@
 Changelog
 =========
 
+## v12.1.2
+
+### Changes
+
+* Added `sandbox` to the plan of the `plan:subscription:updated` event (`EventsPlanSubscriptionUpdated`).
+
 ## v12.1.1
 
 ### Changes
