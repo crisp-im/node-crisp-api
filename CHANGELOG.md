@@ -1,6 +1,13 @@
 Changelog
 =========
 
+## v12.1.3
+
+### Changes
+
+* Added `locks_at` to conversation and conversation lock types (`Conversation` and `ConversationLock`), and to the `session:set_lock` event (`EventsSessionSetLock`).
+* Added `conversations_lock_delay` chatbox setting to website settings types (`WebsiteSettingsChatbox` and `WebsiteSettingsUpdateChatbox`).
+
 ## v12.1.2
 
 ### Changes
