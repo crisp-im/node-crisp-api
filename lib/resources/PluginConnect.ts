@@ -33,6 +33,7 @@ export type PluginConnectWebsitePlan = {
   id?: string;
   name?: string;
   trialing?: boolean;
+  sandbox?: boolean;
 };
 
 export type PluginConnectEndpoints = {

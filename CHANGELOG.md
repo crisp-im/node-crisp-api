@@ -1,6 +1,12 @@
 Changelog
 =========
 
+## v12.1.1
+
+### Changes
+
+* Added `sandbox` to the plan returned by `CrispClient.plugin.listAllConnectWebsites` and `CrispClient.plugin.listConnectWebsitesSince` (`PluginConnectWebsitePlan`).
+
 ## v12.1.0
 
 ### Changes
