@@ -1,6 +1,12 @@
 Changelog
 =========
 
+## v12.1.4
+
+### Changes
+
+* Added `created_at` to the people profile update card (`PeopleProfileUpdateCard`), so that it can be set when adding, saving or updating a people profile.
+
 ## v12.1.3
 
 ### Changes
