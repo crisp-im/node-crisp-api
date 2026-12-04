@@ -61,7 +61,7 @@ export interface HelpdeskPage {
 export interface HelpdeskTreeEntry {
   type?: string;
   slug?: string;
-  order_indexed?: boolean;
+  ordered?: boolean;
   title?: string;
   state?: HelpdeskTreeState;
   children?: HelpdeskTreeEntry[];
