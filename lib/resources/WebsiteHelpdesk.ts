@@ -64,6 +64,7 @@ export interface HelpdeskTreeEntry {
   ordered?: boolean;
   title?: string;
   state?: HelpdeskTreeState;
+  author?: HelpdeskTreeMetadataAuthor;
   children?: HelpdeskTreeEntry[];
 }
 

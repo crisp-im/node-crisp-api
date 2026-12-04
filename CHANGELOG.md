@@ -1,6 +1,13 @@
 Changelog
 =========
 
+## v12.1.5
+
+### Changes
+
+* Renamed `order_indexed` to `ordered` in Helpdesk tree entries (`HelpdeskTreeEntry`), as returned by `CrispClient.website.listHelpdeskTree` and `CrispClient.website.resolveHelpdeskTreePath`.
+* Added `author` to Helpdesk tree entries (`HelpdeskTreeEntry`).
+
 ## v12.1.4
 
 ### Changes
