@@ -66,6 +66,7 @@ export interface HelpdeskTreeEntry {
   state?: HelpdeskTreeState;
   author?: HelpdeskTreeMetadataAuthor;
   children?: HelpdeskTreeEntry[];
+  updated_at?: number;
 }
 
 export interface HelpdeskTreeState {
@@ -86,6 +87,7 @@ export interface HelpdeskTreeMetadata {
   author?: HelpdeskTreeMetadataAuthor;
   color?: string;
   image?: string;
+  updated_at?: number;
 }
 
 export interface HelpdeskTreeMetadataAuthor {
