@@ -62,6 +62,7 @@ export interface PeopleProfileUpdateCard {
   segments?: string[];
   notepad?: string;
   active?: number;
+  created_at?: number;
 }
 
 export interface PeopleProfileCardPerson {
