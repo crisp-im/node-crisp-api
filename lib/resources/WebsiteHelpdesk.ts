@@ -241,9 +241,16 @@ export interface HelpdeskSettingsService {
 export interface HelpdeskSettingsInclude {
   html?: string;
   scripts?: HelpdeskSettingsIncludeScript[];
+  styles?: HelpdeskSettingsIncludeStyle[];
 }
 
 export interface HelpdeskSettingsIncludeScript {
+  title?: string;
+  enabled?: boolean;
+  code?: string;
+}
+
+export interface HelpdeskSettingsIncludeStyle {
   title?: string;
   enabled?: boolean;
   code?: string;
