@@ -187,6 +187,7 @@ export interface HelpdeskSettingsAppearance {
   logos?: HelpdeskSettingsAppearanceLogos;
   banner?: string;
   design?: string;
+  designs?: string[];
   categories?: HelpdeskSettingsAppearanceCategories;
   popular_searches?: Record<string, string[]>;
 }
