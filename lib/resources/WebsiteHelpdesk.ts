@@ -240,6 +240,13 @@ export interface HelpdeskSettingsService {
 
 export interface HelpdeskSettingsInclude {
   html?: string;
+  scripts?: HelpdeskSettingsIncludeScript[];
+}
+
+export interface HelpdeskSettingsIncludeScript {
+  title?: string;
+  enabled?: boolean;
+  code?: string;
 }
 
 export interface HelpdeskSettingsAccess {
