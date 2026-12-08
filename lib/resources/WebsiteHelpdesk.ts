@@ -198,7 +198,7 @@ export interface HelpdeskSettingsAppearanceCategories {
 }
 
 export interface HelpdeskSettingsAppearanceFooter {
-  buttons?: HelpdeskSettingsAppearanceFooterButton[] | null;
+  buttons?: HelpdeskSettingsAppearanceFooterButton[];
 }
 
 export interface HelpdeskSettingsAppearanceFooterButton {
