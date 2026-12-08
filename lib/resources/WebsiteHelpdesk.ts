@@ -189,11 +189,22 @@ export interface HelpdeskSettingsAppearance {
   design?: string;
   designs?: string[];
   categories?: HelpdeskSettingsAppearanceCategories;
+  footer?: HelpdeskSettingsAppearanceFooter;
   popular_searches?: Record<string, string[]>;
 }
 
 export interface HelpdeskSettingsAppearanceCategories {
   cards?: string;
+}
+
+export interface HelpdeskSettingsAppearanceFooter {
+  buttons?: HelpdeskSettingsAppearanceFooterButton[] | null;
+}
+
+export interface HelpdeskSettingsAppearanceFooterButton {
+  type?: string;
+  url?: string;
+  labels?: Record<string, string>;
 }
 
 export interface HelpdeskSettingsAppearanceColor {
