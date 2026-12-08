@@ -203,7 +203,7 @@ export interface HelpdeskSettingsAppearanceFooter {
 
 export interface HelpdeskSettingsAppearanceFooterButton {
   type?: string;
-  url?: string;
+  urls?: Record<string, string>;
   labels?: Record<string, string>;
 }
 
