@@ -360,6 +360,18 @@ export interface EventsMessageAcknowledgeIgnored
   details?: EventsMessageAcknowledgeIgnoredDetails;
 }
 
+export interface EventsMessageAcknowledgeDeliveryDetails {
+  channel: string;
+  delivered: boolean;
+  reason?: string;
+  timestamp: number;
+}
+
+export interface EventsMessageAcknowledgeDelivery
+  extends EventsMessageAcknowledge {
+  delivery: EventsMessageAcknowledgeDeliveryDetails;
+}
+
 export type EventsMessageNotifyUnread = EventsSessionGeneric;
 
 /**************************************************************************
@@ -618,6 +630,7 @@ export interface EventsMap {
   "message:acknowledge:unread:send": EventsMessageAcknowledge;
   "message:acknowledge:delivered": EventsMessageAcknowledge;
   "message:acknowledge:ignored": EventsMessageAcknowledgeIgnored;
+  "message:acknowledge:delivery": EventsMessageAcknowledgeDelivery;
   "message:notify:unread:send": EventsMessageNotifyUnread;
   "message:notify:unread:received": EventsMessageNotifyUnread;
 

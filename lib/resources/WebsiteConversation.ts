@@ -218,6 +218,7 @@ export interface ConversationMessage {
   read?: string;
   delivered?: string;
   ignored?: Record<string, ConversationMessageIgnored>;
+  delivery?: ConversationMessageDelivery[];
   edited?: boolean;
   translated?: boolean;
   automated?: boolean;
@@ -315,6 +316,13 @@ export interface ConversationMessagePreviewInformation {
 export interface ConversationMessageIgnored {
   type?: string;
   reason?: string;
+}
+
+export interface ConversationMessageDelivery {
+  channel?: string;
+  delivered?: boolean;
+  reason?: string;
+  timestamp?: number;
 }
 
 export interface ConversationMessageUser {

@@ -110,6 +110,7 @@ const DEFAULT_RTM_EVENTS = [
   "message:acknowledge:unread:send",
   "message:acknowledge:delivered",
   "message:acknowledge:ignored",
+  "message:acknowledge:delivery",
   "message:notify:unread:send",
   "message:notify:unread:received",
 
