@@ -215,6 +215,7 @@ export interface HelpdeskSettingsAppearanceColor {
 export interface HelpdeskSettingsAppearanceLogos {
   favicon?: string;
   header?: string;
+  header_inverted?: string;
   footer?: string;
 }
 
