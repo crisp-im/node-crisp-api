@@ -188,6 +188,7 @@ export interface HelpdeskSettingsAppearance {
   banner?: string;
   design?: string;
   designs?: string[];
+  animations?: boolean;
   categories?: HelpdeskSettingsAppearanceCategories;
   footer?: HelpdeskSettingsAppearanceFooter;
   popular_searches?: Record<string, string[]>;
