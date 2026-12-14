@@ -21,6 +21,7 @@ export type WebsiteTeam = {
   name?: string;
   emoji?: string;
   operators?: string[];
+  role_id?: string | null;
   created_at?: number;
   updated_at?: number;
 }
