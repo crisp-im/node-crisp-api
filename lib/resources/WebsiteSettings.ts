@@ -53,6 +53,8 @@ export interface WebsiteSettingsInbox {
 export interface WebsiteSettingsEmails {
   rating?: boolean;
   transcript?: boolean;
+  transcript_trigger?: "last_message" | "resolved";
+  transcript_delay?: number;
   trackers?: boolean;
   junk_filter?: boolean;
 }
@@ -63,6 +65,9 @@ export interface WebsiteSettingsChatbox {
   conversations_nudge?: boolean;
   conversations_lock?: "disabled" | "resolve_and_lock" | "resolve_or_lock";
   conversations_lock_delay?: number;
+  rating_request?: boolean;
+  rating_request_trigger?: "last_message" | "resolved";
+  rating_request_delay?: number;
   wait_game?: boolean;
   website_logo?: boolean;
   last_operator_face?: boolean;
@@ -146,6 +151,8 @@ export interface WebsiteSettingsUpdateInbox {
 export interface WebsiteSettingsUpdateEmails {
   rating?: boolean;
   transcript?: boolean;
+  transcript_trigger?: "last_message" | "resolved";
+  transcript_delay?: number;
   trackers?: boolean;
   junk_filter?: boolean;
 }
@@ -156,6 +163,9 @@ export interface WebsiteSettingsUpdateChatbox {
   conversations_nudge?: boolean;
   conversations_lock?: "disabled" | "resolve_and_lock" | "resolve_or_lock";
   conversations_lock_delay?: number;
+  rating_request?: boolean;
+  rating_request_trigger?: "last_message" | "resolved";
+  rating_request_delay?: number;
   wait_game?: boolean;
   website_logo?: boolean;
   last_operator_face?: boolean;
