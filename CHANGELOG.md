@@ -1,6 +1,12 @@
 Changelog
 =========
 
+## v12.1.8
+
+### Changes
+
+* Added `session:request:feedback` RTM event, sent when the visitor is asked to rate the conversation.
+
 ## v12.1.7
 
 ### Changes

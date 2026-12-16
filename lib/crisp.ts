@@ -67,6 +67,7 @@ const DEFAULT_RTM_EVENTS = [
   "session:update_availability",
   "session:update_verify",
   "session:request:initiated",
+  "session:request:feedback",
   "session:set_email",
   "session:set_phone",
   "session:set_address",

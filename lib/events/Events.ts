@@ -77,6 +77,10 @@ export interface EventsSessionUpdateVerify extends EventsSessionGeneric {
 
 export type EventsSessionRequestInitiated = EventsSessionGeneric;
 
+export interface EventsSessionRequestFeedback extends EventsWebsiteGeneric {
+  session_id: string;
+}
+
 export interface EventsSessionSetEmail extends EventsSessionGeneric {
   email: string;
 }
@@ -587,6 +591,7 @@ export interface EventsMap {
   "session:update_availability": EventsSessionUpdateAvailability;
   "session:update_verify": EventsSessionUpdateVerify;
   "session:request:initiated": EventsSessionRequestInitiated;
+  "session:request:feedback": EventsSessionRequestFeedback;
   "session:set_email": EventsSessionSetEmail;
   "session:set_phone": EventsSessionSetPhone;
   "session:set_address": EventsSessionSetAddress;
