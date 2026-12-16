@@ -87,6 +87,7 @@ export interface HelpdeskTreeMetadata {
   author?: HelpdeskTreeMetadataAuthor;
   color?: string;
   image?: string;
+  icon?: string;
   updated_at?: number;
 }
 
@@ -188,6 +189,26 @@ export interface HelpdeskSettingsAppearance {
   color?: HelpdeskSettingsAppearanceColor;
   logos?: HelpdeskSettingsAppearanceLogos;
   banner?: string;
+  design?: string;
+  designs?: string[];
+  animations?: string;
+  categories?: HelpdeskSettingsAppearanceCategories;
+  footer?: HelpdeskSettingsAppearanceFooter;
+  popular_searches?: Record<string, string[]>;
+}
+
+export interface HelpdeskSettingsAppearanceCategories {
+  cards?: string;
+}
+
+export interface HelpdeskSettingsAppearanceFooter {
+  buttons?: HelpdeskSettingsAppearanceFooterButton[];
+}
+
+export interface HelpdeskSettingsAppearanceFooterButton {
+  type?: string;
+  urls?: Record<string, string>;
+  labels?: Record<string, string>;
 }
 
 export interface HelpdeskSettingsAppearanceColor {
@@ -198,6 +219,7 @@ export interface HelpdeskSettingsAppearanceColor {
 export interface HelpdeskSettingsAppearanceLogos {
   favicon?: string;
   header?: string;
+  header_inverted?: string;
   footer?: string;
 }
 
@@ -234,6 +256,20 @@ export interface HelpdeskSettingsService {
 
 export interface HelpdeskSettingsInclude {
   html?: string;
+  scripts?: HelpdeskSettingsIncludeScript[];
+  styles?: HelpdeskSettingsIncludeStyle[];
+}
+
+export interface HelpdeskSettingsIncludeScript {
+  title?: string;
+  enabled?: boolean;
+  code?: string;
+}
+
+export interface HelpdeskSettingsIncludeStyle {
+  title?: string;
+  enabled?: boolean;
+  code?: string;
 }
 
 export interface HelpdeskSettingsAccess {
