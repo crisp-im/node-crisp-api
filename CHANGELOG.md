@@ -1,6 +1,13 @@
 Changelog
 =========
 
+## v12.1.7
+
+### Changes
+
+* Added `transcript_trigger` and `transcript_delay` email settings to website settings types.
+* Added `rating_request`, `rating_request_trigger` and `rating_request_delay` chatbox settings to website settings types.
+
 ## v12.1.5
 
 ### Changes
