@@ -117,6 +117,11 @@ export interface EventsSessionSetBlock extends EventsSessionGeneric {
   is_blocked: boolean;
 }
 
+export interface EventsSessionSetLock extends EventsSessionGeneric {
+  is_locked: boolean;
+  locks_at?: number;
+}
+
 export interface EventsSessionSetOpened extends EventsSessionGeneric {
   operator: EventsOperator;
 }
@@ -355,6 +360,18 @@ export interface EventsMessageAcknowledgeIgnored
   details?: EventsMessageAcknowledgeIgnoredDetails;
 }
 
+export interface EventsMessageAcknowledgeDeliveryDetails {
+  channel: string;
+  delivered: boolean;
+  reason?: string;
+  timestamp: number;
+}
+
+export interface EventsMessageAcknowledgeDelivery
+  extends EventsMessageAcknowledge {
+  delivery: EventsMessageAcknowledgeDeliveryDetails;
+}
+
 export type EventsMessageNotifyUnread = EventsSessionGeneric;
 
 /**************************************************************************
@@ -553,6 +570,7 @@ export interface EventsPlanSubscriptionUpdated extends EventsWebsiteGeneric {
     name: string;
     price?: number;
     trialing: boolean;
+    sandbox: boolean;
   };
 }
 
@@ -579,6 +597,7 @@ export interface EventsMap {
   "session:set_data": EventsSessionSetData;
   "session:set_segments": EventsSessionSetSegments;
   "session:set_block": EventsSessionSetBlock;
+  "session:set_lock": EventsSessionSetLock;
   "session:set_opened": EventsSessionSetOpened;
   "session:set_closed": EventsSessionSetClosed;
   "session:set_participants": EventsSessionSetParticipants;
@@ -611,6 +630,7 @@ export interface EventsMap {
   "message:acknowledge:unread:send": EventsMessageAcknowledge;
   "message:acknowledge:delivered": EventsMessageAcknowledge;
   "message:acknowledge:ignored": EventsMessageAcknowledgeIgnored;
+  "message:acknowledge:delivery": EventsMessageAcknowledgeDelivery;
   "message:notify:unread:send": EventsMessageNotifyUnread;
   "message:notify:unread:received": EventsMessageNotifyUnread;
 

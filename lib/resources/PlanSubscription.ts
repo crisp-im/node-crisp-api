@@ -31,6 +31,7 @@ export type PlanSubscription = {
   website?: PlanSubscriptionWebsite;
   coupon_redeemed?: boolean;
   card_id?: string;
+  currency?: string;
   owner?: PlanSubscriptionOwner;
 }
 

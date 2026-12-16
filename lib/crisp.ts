@@ -87,6 +87,7 @@ const DEFAULT_RTM_EVENTS = [
   "session:sync:topic",
   "session:set_state",
   "session:set_block",
+  "session:set_lock",
   "session:set_segments",
   "session:set_opened",
   "session:set_closed",
@@ -109,6 +110,7 @@ const DEFAULT_RTM_EVENTS = [
   "message:acknowledge:unread:send",
   "message:acknowledge:delivered",
   "message:acknowledge:ignored",
+  "message:acknowledge:delivery",
   "message:notify:unread:send",
   "message:notify:unread:received",
 

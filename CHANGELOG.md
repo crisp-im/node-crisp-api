@@ -1,6 +1,56 @@
 Changelog
 =========
 
+## v12.1.5
+
+### Changes
+
+* Renamed `order_indexed` to `ordered` in Helpdesk tree entries (`HelpdeskTreeEntry`), as returned by `CrispClient.website.listHelpdeskTree` and `CrispClient.website.resolveHelpdeskTreePath`.
+* Added `author` to Helpdesk tree entries (`HelpdeskTreeEntry`).
+
+## v12.1.4
+
+### Changes
+
+* Added `created_at` to the people profile update card (`PeopleProfileUpdateCard`), so that it can be set when adding, saving or updating a people profile.
+
+## v12.1.3
+
+### Changes
+
+* Added `locks_at` to conversation types (`Conversation` and `ConversationLock`), and to the `session:set_lock` event (`EventsSessionSetLock`).
+* Added `conversations_lock_delay` chatbox setting to website settings types.
+
+## v12.1.2
+
+### Changes
+
+* Added `sandbox` to the plan of the `plan:subscription:updated` event (`EventsPlanSubscriptionUpdated`).
+
+## v12.1.1
+
+### Changes
+
+* Added `sandbox` to the plan returned by `CrispClient.plugin.listAllConnectWebsites` and `CrispClient.plugin.listConnectWebsitesSince` (`PluginConnectWebsitePlan`).
+
+## v12.1.0
+
+### Changes
+
+* Added `CrispClient.website.getLockStatusForConversation` and `CrispClient.website.lockOrUnlockConversation` methods, and `is_locked` and `resolved_at` to conversation types.
+* Added `conversations_nudge` and `conversations_lock` chatbox settings to website settings types.
+* Added `session:set_lock` event.
+
+## v12.0.3
+
+### Changes
+
+* Added `email_channel` to the chatbox website settings (`WebsiteSettingsChatbox` and `WebsiteSettingsUpdateChatbox`).
+
+### Fixes
+
+* Fixed operator types to use the `snake_case` field names returned and expected by the REST API (`user_id`, `first_name`, `last_name`, `has_token`), instead of `camelCase` ones that were never populated or sent. Affects `WebsiteOperator`, `WebsiteOperatorsLastActiveListOne` and `WebsiteOperatorEmail` (used by `sendEmailToWebsiteOperators()`).
+
 ## v12.0.2
 
 ### Changes
