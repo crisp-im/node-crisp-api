@@ -177,6 +177,7 @@ export interface HelpdeskRedirection {
 export interface HelpdeskSettings {
   name?: string;
   appearance?: HelpdeskSettingsAppearance;
+  metadata?: HelpdeskSettingsMetadata;
   localization?: HelpdeskSettingsLocalization;
   section?: HelpdeskSettingsSection;
   behavior?: HelpdeskSettingsBehavior;
@@ -242,6 +243,11 @@ export interface HelpdeskSettingsAppearanceLogos {
   header?: string;
   header_inverted?: string;
   footer?: string;
+}
+
+export interface HelpdeskSettingsMetadata {
+  descriptions?: Record<string, string>;
+  image?: string;
 }
 
 export interface HelpdeskSettingsLocalization {
