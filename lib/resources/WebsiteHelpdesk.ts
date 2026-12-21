@@ -193,6 +193,7 @@ export interface HelpdeskSettingsAppearance {
   design?: string;
   designs?: string[];
   animations?: string;
+  fonts?: string;
   categories?: HelpdeskSettingsAppearanceCategories;
   links?: HelpdeskSettingsAppearanceLinks;
   strings?: Record<string, Record<string, string>>;
