@@ -1471,6 +1471,14 @@ CrispClient.website.checkWebsiteExists(domain);
 
 =========================
 
+https://docs.crisp.chat/references/rest-api/v1/#check-if-website-can-be-accessed
+
+var websiteID = "8c842203-7ed8-4e29-a608-7cf78a7d2fcc";
+
+CrispClient.website.checkWebsiteCanBeAccessed(websiteID);
+
+=========================
+
 https://docs.crisp.chat/references/rest-api/v1/#get-a-website
 
 var websiteID = "8c842203-7ed8-4e29-a608-7cf78a7d2fcc";

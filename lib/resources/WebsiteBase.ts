@@ -47,6 +47,15 @@ class WebsiteBase extends BaseResource {
   };
 
   /**
+   * Check If Website Can Be Accessed
+   */
+  checkWebsiteCanBeAccessed(websiteID: string) {
+    return this.crisp.head(
+      this.crisp.prepareRestUrl(["website", websiteID])
+    );
+  };
+
+  /**
    * Get A Website
    */
   getWebsite(websiteID: string): Promise<Website> {

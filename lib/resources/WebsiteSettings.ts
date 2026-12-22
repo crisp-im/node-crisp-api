@@ -102,6 +102,7 @@ export interface WebsiteSettingsChatbox {
   helpdesk_navigate?: string;
   status_health_dead?: boolean;
   check_domain?: boolean;
+  presentation?: "default" | "flash";
   color_theme?: string;
   color_mode?: string;
   layout_theme?: string;
@@ -200,6 +201,7 @@ export interface WebsiteSettingsUpdateChatbox {
   helpdesk_navigate?: string;
   status_health_dead?: boolean;
   check_domain?: boolean;
+  presentation?: "default" | "flash";
   color_theme?: string;
   color_mode?: string;
   layout_theme?: string;

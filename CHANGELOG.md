@@ -1,6 +1,13 @@
 Changelog
 =========
 
+## v12.2.0
+
+### Changes
+
+* Added `CrispClient.website.checkWebsiteCanBeAccessed` method, to check if a website can be accessed with your authentication token.
+* Added `presentation` chatbox setting to website settings types.
+
 ## v12.1.8
 
 ### Changes

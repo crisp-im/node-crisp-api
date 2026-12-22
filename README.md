@@ -1812,6 +1812,18 @@ All methods that you will most likely need when building a Crisp integration are
       ```
       </details>
 
+  * **Check If Website Can Be Accessed**: [Reference](https://docs.crisp.chat/references/rest-api/v1/#check-if-website-can-be-accessed)
+    * `CrispClient.website.checkWebsiteCanBeAccessed(websiteID)`
+    * <details>
+      <summary>See Example</summary>
+
+      ```javascript
+      var websiteID = "8c842203-7ed8-4e29-a608-7cf78a7d2fcc";
+
+      CrispClient.website.checkWebsiteCanBeAccessed(websiteID);
+      ```
+      </details>
+
   * **Get A Website**: [Reference](https://docs.crisp.chat/references/rest-api/v1/#get-a-website)
     * `CrispClient.website.getWebsite(websiteID)`
     * <details>
