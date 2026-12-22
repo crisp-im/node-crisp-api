@@ -195,6 +195,7 @@ export interface HelpdeskSettingsAppearance {
   animations?: string;
   fonts?: string;
   categories?: HelpdeskSettingsAppearanceCategories;
+  footer?: HelpdeskSettingsAppearanceFooter;
   links?: HelpdeskSettingsAppearanceLinks;
   strings?: Record<string, Record<string, string>>;
   popular_searches?: Record<string, string[]>;
@@ -204,21 +205,24 @@ export interface HelpdeskSettingsAppearanceCategories {
   cards?: string;
 }
 
-export interface HelpdeskSettingsAppearanceLinks {
-  contact_buttons?: HelpdeskSettingsAppearanceLinksContactButton[];
-  header_logo?: HelpdeskSettingsAppearanceLinksLogo;
-  header_button?: HelpdeskSettingsAppearanceLinksButton;
-  sidebar_button?: HelpdeskSettingsAppearanceLinksButton;
-  footer_logo?: HelpdeskSettingsAppearanceLinksLogo;
+export interface HelpdeskSettingsAppearanceFooter {
+  buttons?: HelpdeskSettingsAppearanceFooterButton[];
 }
 
-export interface HelpdeskSettingsAppearanceLinksContactButton {
+export interface HelpdeskSettingsAppearanceFooterButton {
   type?: string;
   visible?: boolean;
   icon?: string | null;
   labels?: Record<string, string>;
   urls?: Record<string, string>;
   new_tab?: boolean;
+}
+
+export interface HelpdeskSettingsAppearanceLinks {
+  header_logo?: HelpdeskSettingsAppearanceLinksLogo;
+  header_button?: HelpdeskSettingsAppearanceLinksButton;
+  sidebar_button?: HelpdeskSettingsAppearanceLinksButton;
+  footer_logo?: HelpdeskSettingsAppearanceLinksLogo;
 }
 
 export interface HelpdeskSettingsAppearanceLinksButton {
