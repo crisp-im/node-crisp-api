@@ -445,7 +445,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.post(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "path", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ]),
 
       null,
@@ -463,7 +463,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.get(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "path", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ])
     );
   };
@@ -479,7 +479,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.patch(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "path", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ]),
 
       null, update
@@ -496,7 +496,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.delete(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "path", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ])
     );
   };
@@ -511,7 +511,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.get(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "content", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ])
     );
   };
@@ -527,7 +527,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.put(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "content", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ]),
 
       null,
@@ -548,7 +548,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.get(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "metadata", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ])
     );
   };
@@ -564,7 +564,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.patch(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "metadata", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ]),
 
       null, metadata
@@ -581,7 +581,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.get(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "alternates", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ])
     );
   };
@@ -596,7 +596,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.patch(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "alternates", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ]),
 
       null, alternates
@@ -613,7 +613,7 @@ class WebsiteHelpdesk extends BaseResource {
     return this.crisp.get(
       this.crisp.prepareRestUrl([
         "website", websiteID, "helpdesk", "tree", "page", locale,
-        contentType, path
+        contentType, ...(path || "").split("/")
       ])
     );
   };

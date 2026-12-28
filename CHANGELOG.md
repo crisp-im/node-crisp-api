@@ -1,6 +1,16 @@
 Changelog
 =========
 
+## v12.2.1
+
+### Security
+
+* Fixed a path traversal vulnerability, where identifiers passed to API methods (eg. `sessionID`) were not encoded in the request URL, and could be crafted to reach another API route. All path segments are now encoded. Upgrading is strongly recommended if you pass untrusted identifiers to the library.
+
+### Changes
+
+* Identifiers and paths should now be passed raw to API methods. If you were already URL-encoding them, stop doing so, otherwise they will be encoded twice.
+
 ## v12.2.0
 
 ### Changes

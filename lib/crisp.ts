@@ -170,6 +170,12 @@ const services = {
 };
 
 /**************************************************************************
+ * INSTANCES
+ ***************************************************************************/
+
+const LONE_SURROGATES_REGEX = /\p{Surrogate}/gu;
+
+/**************************************************************************
  * INTERFACES
  ***************************************************************************/
 
@@ -583,13 +589,17 @@ class Crisp {
   }
 
   /**
-   * Prepares a URI based from path segments
+   * Prepares a URI based from path segments (each segment gets encoded)
    */
   prepareRestUrl(paths: string[]) {
     if (Array.isArray(paths) === true) {
       let output = this._rest.host + this._rest.basePath;
 
-      output += paths.join("/");
+      output += paths
+        .map((path) => {
+          return this.__encodeRestPathSegment(path);
+        })
+        .join("/");
 
       return output;
     }
@@ -999,6 +1009,23 @@ class Crisp {
           (response?.body?.data || {})
         );
       });
+  }
+
+  /**
+   * Encodes a single REST path segment
+   */
+  private __encodeRestPathSegment(segment: string): string {
+    // Replace lone surrogates (encoding them would throw)
+    const value = String(segment ?? "").replace(
+      LONE_SURROGATES_REGEX, "\uFFFD"
+    );
+
+    // Encode dot segments twice (URL parsers resolve '%2E%2E' as '..')
+    if (value === "." || value === "..") {
+      return "%252E".repeat(value.length);
+    }
+
+    return encodeURIComponent(value);
   }
 
   /**
