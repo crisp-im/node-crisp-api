@@ -193,12 +193,17 @@ export interface HelpdeskSettingsAppearance {
   design?: string;
   designs?: string[];
   animations?: string;
-  fonts?: string;
+  fonts?: HelpdeskSettingsAppearanceFonts | null;
   categories?: HelpdeskSettingsAppearanceCategories;
   footer?: HelpdeskSettingsAppearanceFooter;
   links?: HelpdeskSettingsAppearanceLinks;
   strings?: Record<string, Record<string, string>>;
   popular_searches?: Record<string, string[]>;
+}
+
+export interface HelpdeskSettingsAppearanceFonts {
+  heading?: string;
+  body?: string;
 }
 
 export interface HelpdeskSettingsAppearanceCategories {
