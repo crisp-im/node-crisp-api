@@ -63,6 +63,9 @@ export interface HelpdeskTreeEntry {
   slug?: string;
   ordered?: boolean;
   title?: string;
+  icon?: string;
+  url?: string;
+  empty?: boolean;
   state?: HelpdeskTreeState;
   author?: HelpdeskTreeMetadataAuthor;
   children?: HelpdeskTreeEntry[];
@@ -88,6 +91,8 @@ export interface HelpdeskTreeMetadata {
   color?: string;
   image?: string;
   icon?: string;
+  url?: string;
+  home?: string;
   updated_at?: number;
 }
 
