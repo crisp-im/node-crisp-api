@@ -177,6 +177,7 @@ export interface HelpdeskRedirection {
 export interface HelpdeskSettings {
   name?: string;
   appearance?: HelpdeskSettingsAppearance;
+  metadata?: HelpdeskSettingsMetadata;
   localization?: HelpdeskSettingsLocalization;
   section?: HelpdeskSettingsSection;
   behavior?: HelpdeskSettingsBehavior;
@@ -192,9 +193,17 @@ export interface HelpdeskSettingsAppearance {
   design?: string;
   designs?: string[];
   animations?: string;
+  fonts?: HelpdeskSettingsAppearanceFonts | null;
   categories?: HelpdeskSettingsAppearanceCategories;
   footer?: HelpdeskSettingsAppearanceFooter;
+  links?: HelpdeskSettingsAppearanceLinks;
+  strings?: Record<string, Record<string, string>>;
   popular_searches?: Record<string, string[]>;
+}
+
+export interface HelpdeskSettingsAppearanceFonts {
+  heading?: string;
+  body?: string;
 }
 
 export interface HelpdeskSettingsAppearanceCategories {
@@ -207,8 +216,31 @@ export interface HelpdeskSettingsAppearanceFooter {
 
 export interface HelpdeskSettingsAppearanceFooterButton {
   type?: string;
-  urls?: Record<string, string>;
+  visible?: boolean;
+  icon?: string | null;
   labels?: Record<string, string>;
+  urls?: Record<string, string>;
+  new_tab?: boolean;
+}
+
+export interface HelpdeskSettingsAppearanceLinks {
+  header_logo?: HelpdeskSettingsAppearanceLinksLogo;
+  header_button?: HelpdeskSettingsAppearanceLinksButton;
+  sidebar_button?: HelpdeskSettingsAppearanceLinksButton;
+  footer_logo?: HelpdeskSettingsAppearanceLinksLogo;
+}
+
+export interface HelpdeskSettingsAppearanceLinksButton {
+  visible?: boolean;
+  icon?: string | null;
+  labels?: Record<string, string>;
+  urls?: Record<string, string>;
+  new_tab?: boolean;
+}
+
+export interface HelpdeskSettingsAppearanceLinksLogo {
+  urls?: Record<string, string>;
+  new_tab?: boolean;
 }
 
 export interface HelpdeskSettingsAppearanceColor {
@@ -221,6 +253,11 @@ export interface HelpdeskSettingsAppearanceLogos {
   header?: string;
   header_inverted?: string;
   footer?: string;
+}
+
+export interface HelpdeskSettingsMetadata {
+  descriptions?: Record<string, string>;
+  image?: string;
 }
 
 export interface HelpdeskSettingsLocalization {
